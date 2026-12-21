@@ -32,13 +32,14 @@ I'm building practical skills in networking, defensive cybersecurity and softwar
 | [Windows Endpoint Hardening](labs/windows-hardening/) | Endpoint protection, firewall, Secure Boot |
 | [Security Log Analysis](labs/security-logs/) | Event Viewer, failed sign-in analysis (group project) |
 
-These are documented academic labs, not professional employment. Raw records and personal identifiers are excluded.
+These are independently completed academic labs, except the explicitly labelled collaborative security log project. They are not professional employment. Raw records and personal identifiers are excluded.
 
 ## 🎯 Current goals
 
 - Build and document authorized networking and defensive security labs.
 - Strengthen Linux and Python fundamentals.
 - Prepare for CompTIA Security+.
+- Build a stronger defensive security portfolio ahead of my third-year internship.
 - Develop practical projects and clear technical documentation.
 
 ## 🤝 Collaboration
