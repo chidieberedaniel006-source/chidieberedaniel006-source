@@ -1,6 +1,6 @@
 # Windows Endpoint Hardening
 
-**Project type:** Academic SOC simulation
+**Project type:** Independently completed academic SOC simulation
 
 ## Practical work
 
