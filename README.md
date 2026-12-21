@@ -16,11 +16,23 @@ I'm building practical skills in networking, defensive cybersecurity and softwar
 - Java programming and Git
 - Learning Linux and Python
 
-## 📂 Featured project
+## 📂 Featured projects
 
 | Project | Description |
 | --- | --- |
 | [BU-DineSync](https://github.com/chidieberedaniel006-source/BU-DineSync-) | Collaborative campus cafeteria and meal verification system project |
+
+## Cybersecurity lab portfolio
+
+| Lab | Skills |
+| --- | --- |
+| [Wireshark Traffic Analysis](labs/wireshark/) | Packet capture, DNS, HTTP, TLS |
+| [Python Network Traffic Analysis](labs/scapy/) | Python, Scapy, network flow analysis |
+| [Cisco Static Routing](labs/cisco/) | LANs, IP addressing, routing |
+| [Windows Endpoint Hardening](labs/windows-hardening/) | Endpoint protection, firewall, Secure Boot |
+| [Security Log Analysis](labs/security-logs/) | Event Viewer, failed sign-in analysis (group project) |
+
+These are documented academic labs, not professional employment. Raw records and personal identifiers are excluded.
 
 ## 🎯 Current goals
 
