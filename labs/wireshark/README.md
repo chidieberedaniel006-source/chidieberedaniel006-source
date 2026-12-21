@@ -1,6 +1,6 @@
 # Network Traffic Analysis with Wireshark
 
-**Project type:** Academic lab
+**Project type:** Independently completed academic lab
 
 ## Practical work
 
