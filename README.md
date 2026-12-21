@@ -1,34 +1,37 @@
-# Hi, I'm Chidiebere Daniel 👋
+# Hi, I'm Daniel 👋
 
-I'm a Cybersecurity student at **Babcock University**, building a strong foundation in networking, information security, and practical computing.
+**Cybersecurity Student | Networking Enthusiast | Aspiring Security Professional**
 
-I'm at the beginning of my cybersecurity journey, and I use this GitHub profile to document what I'm learning, share hands-on projects, and track my progress.
+I'm building practical skills in networking, defensive cybersecurity and software development. This portfolio documents my learning journey and projects.
 
-## 🔐 What I'm learning
+## 🔐 Technical skills & learning
 
-- **Networking:** TCP/IP, DNS, HTTP, and common network services
-- **Cybersecurity:** Security fundamentals, common threats, and defensive practices
-- **Linux:** Command line, file permissions, and system administration basics
-- **Python:** Programming fundamentals and simple automation
-- **Technical documentation:** Writing clear notes and lab reports
+![Networking](https://img.shields.io/badge/Networking-Fundamentals-blue)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Learning-00875A)
+![Java](https://img.shields.io/badge/Java-Programming-orange)
+![Git](https://img.shields.io/badge/Git-Version%20Control-red)
 
-## 🧪 What you'll find here
+- Networking fundamentals and network security
+- Cybersecurity fundamentals and risk management
+- Java programming and Git
+- Learning Linux and Python
 
-I’m building this portfolio gradually. Expect to see:
+## 📂 Featured project
 
-- Beginner-friendly networking and security labs
-- Linux learning notes and security checklists
-- Python scripts and small automation projects
-- Project documentation explaining what I did and what I learned
+| Project | Description |
+| --- | --- |
+| [BU-DineSync](https://github.com/chidieberedaniel006-source/BU-DineSync-) | Collaborative campus cafeteria and meal verification system project |
 
-## 🚀 Current focus
+## 🎯 Current goals
 
-My current priority is strengthening my networking fundamentals, becoming more confident with Linux and Python, and completing practical cybersecurity projects.
+- Build and document authorized networking and defensive security labs.
+- Strengthen Linux and Python fundamentals.
+- Prepare for CompTIA Security+.
+- Develop practical projects and clear technical documentation.
 
-## 🤝 Let's connect
+## 🤝 Collaboration
 
-I'm open to learning from others, collaborating on beginner-friendly projects, and connecting with people in IT and cybersecurity.
+Open to beginner-friendly projects, technical discussions and learning opportunities in cybersecurity.
 
 ---
-
 *Learning consistently. Building practically. Improving one project at a time.*
