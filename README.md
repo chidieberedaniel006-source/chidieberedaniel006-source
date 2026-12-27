@@ -34,6 +34,11 @@ I'm building practical skills in networking, defensive cybersecurity and softwar
 
 These are independently completed academic labs, except the explicitly labelled collaborative security log project. They are not professional employment. Raw records and personal identifiers are excluded.
 
+## 🎓 Course certificates
+
+**Digital Foundations & The Human Firewall (CYB 109)**  
+Sycom Academy · Passed 22 June 2026
+
 ## 🎯 Current goals
 
 - Build and document authorized networking and defensive security labs.
