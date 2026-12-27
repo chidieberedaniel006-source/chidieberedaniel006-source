@@ -1,8 +1,10 @@
 # Hi, I'm Daniel 👋
 
-**Cybersecurity Student | Networking Enthusiast | Aspiring Security Professional**
+**Cybersecurity Student | Aspiring GRC Analyst | Network Security | Python | Babcock University**
 
-I'm building practical skills in networking, defensive cybersecurity and software development. This portfolio documents my learning journey and projects.
+I'm interested in governance, risk and compliance (GRC). My network security labs give me a way to practise asking two questions about each security control. What risk does it reduce? What evidence would show that it's working?
+
+For example, my [Windows hardening lab](labs/windows-hardening/) covers firewall settings. To assess a rule that blocks unwanted inbound traffic, I'd compare the configured rule with the result of a controlled connection test.
 
 ## 🔐 Technical skills & learning
 
@@ -45,7 +47,7 @@ Sycom Academy · Passed 22 June 2026
 - Strengthen Linux and Python fundamentals.
 - Prepare for CompTIA Security+.
 - Build a stronger defensive security portfolio ahead of my third-year internship.
-- Develop practical projects and clear technical documentation.
+- Build a risk register for a lab environment and map each risk to a control and supporting evidence.
 
 ## 🤝 Collaboration
 
