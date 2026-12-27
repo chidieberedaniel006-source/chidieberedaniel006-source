@@ -1,28 +1,32 @@
 # Hi, I'm Daniel 👋
 
-**Cybersecurity Student | Aspiring GRC Analyst | Network Security | Python | Babcock University**
+**Cybersecurity Student | GRC | Network Security | Python | Web Development | Team Lead | Babcock University**
 
-I'm interested in governance, risk and compliance (GRC). My network security labs give me a way to practise asking two questions about each security control. What risk does it reduce? What evidence would show that it's working?
+I study Cyber Security at Babcock University. I use Python to make sense of network traffic, build websites and lead the BU-DineSync student project.
 
-For example, my [Windows hardening lab](labs/windows-hardening/) covers firewall settings. To assess a rule that blocks unwanted inbound traffic, I'd compare the configured rule with the result of a controlled connection test.
+As course representative, I coordinate group work and communicate timetable changes between lecturers and classmates. I speak English and Nigerian Pidgin.
 
-## 🔐 Technical skills & learning
+## Skills and learning
 
-![Networking](https://img.shields.io/badge/Networking-Fundamentals-blue)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Learning-00875A)
-![Java](https://img.shields.io/badge/Java-Programming-orange)
-![Git](https://img.shields.io/badge/Git-Version%20Control-red)
-
-- Networking fundamentals and network security
-- Cybersecurity fundamentals and risk management
-- Java programming and Git
-- Learning Linux and Python
-
-## 📂 Featured projects
-
-| Project | Description |
+| Area | What I practise |
 | --- | --- |
-| [BU-DineSync](https://github.com/chidieberedaniel006-source/BU-DineSync-) | Collaborative campus cafeteria and meal verification system project |
+| Network security | Wireshark packet analysis, pfSense firewall configuration and Cisco static routing |
+| Endpoint security | Windows hardening and troubleshooting failed sign-ins with Event Viewer |
+| Programming | Python and Scapy for traffic analysis, Java fundamentals, Git and GitHub for version control |
+| Web development | Backend architecture design, website deployment and domain management |
+| Team leadership | Project coordination, requirements documentation and explaining technical decisions |
+
+I'm developing my skills in **governance, risk and compliance (GRC)** and risk management. One question I bring to my firewall labs is how to show that a rule works. I'd compare the intended policy with the configured rule, a controlled connection test and the resulting logs.
+
+## Featured projects
+
+### [BU-DineSync](https://github.com/chidieberedaniel006-source/BU-DineSync-)
+
+I lead the team designing a meal verification system for our campus cafeteria. I helped document the requirements and [proposed a backend architecture](https://github.com/chidieberedaniel006-source/BU-DineSync-/blob/53b1616c1fd6c3696cb13611f30228d419b334a1/02-architecture.md). One design problem was how to prevent two counters from recording the same meal when both scan a pass at once. My proposal uses a unique database constraint for each single-use entitlement.
+
+### [Brain German Language Academy](https://braingermanacademy.com)
+
+I built and deployed the academy website and configured its custom domain. Learners can compare courses, choose self-study or live lessons and request a tutor.
 
 ## Cybersecurity lab portfolio
 
@@ -41,17 +45,9 @@ These are independently completed academic labs, except the explicitly labelled 
 **Digital Foundations & The Human Firewall (CYB 109)**  
 Sycom Academy · Passed 22 June 2026
 
-## 🎯 Current goals
+## Current goals
 
-- Build and document authorized networking and defensive security labs.
-- Strengthen Linux and Python fundamentals.
-- Prepare for CompTIA Security+.
-- Build a stronger defensive security portfolio ahead of my third-year internship.
 - Build a risk register for a lab environment and map each risk to a control and supporting evidence.
+- Strengthen my Linux and Python skills and prepare for CompTIA Security+.
 
-## 🤝 Collaboration
-
-Open to beginner-friendly projects, technical discussions and learning opportunities in cybersecurity.
-
----
-*Learning consistently. Building practically. Improving one project at a time.*
+I'm open to collaborations and internship opportunities in cybersecurity, GRC, network security and IT support.
